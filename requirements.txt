@@ -1,0 +1,22 @@
+# Protocolo Delta-Zero
+# Dependências do sistema
+
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Data handling
+python-dateutil>=2.8.2
+
+# Optional: Para integração com APIs de mercado
+# requests>=2.31.0
+# websocket-client>=1.6.0
+
+# Optional: Para análise avançada
+# scipy>=1.11.0
+# scikit-learn>=1.3.0
+
+# Development
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.1.0
